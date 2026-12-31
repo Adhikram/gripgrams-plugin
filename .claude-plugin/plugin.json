@@ -7,6 +7,8 @@
   "homepage": "https://gripgrams.com",
   "repository": "https://github.com/Adhikram/gripgrams-plugin",
   "privacyPolicyUrl": "https://gripgrams.com/privacy/",
+  "documentationUrl": "https://github.com/Adhikram/gripgrams-plugin#readme",
+  "termsOfServiceUrl": "https://gripgrams.com/terms/",
   "license": "MIT",
   "keywords": ["health", "habits", "medication", "workout", "meal-plan", "mcp"]
 }
