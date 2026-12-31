@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "gripgrams": { "type": "http", "url": "https://mcp.gripgrams.com/mcp" }
+  }
+}

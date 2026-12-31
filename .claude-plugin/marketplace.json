@@ -1,0 +1,6 @@
+{
+  "name": "gripgrams-plugin",
+  "description": "GripGrams for Claude",
+  "owner": { "name": "Adhikram Maitra" },
+  "plugins": [{ "name": "gripgrams", "source": "./", "description": "Plan and log your health in GripGrams from Claude." }]
+}
