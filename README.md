@@ -13,13 +13,8 @@ GripGrams is a health app for Android, iPhone and the web: tasks and medicine re
 ## Set up
 
 1. Get a GripGrams account at [gripgrams.com](https://gripgrams.com) or in the app.
-2. Install the plugin. In Claude Code you can also install it from this repo:
-
-   ```
-   claude plugin marketplace add Adhikram/gripgrams-plugin
-   claude plugin install gripgrams@gripgrams-plugin
-   ```
-3. Connect: Claude opens a gripgrams.com page. Sign in, check what Claude may do, and choose **Allow**. In Claude Code, start this with `/mcp`.
+2. Add GripGrams from the plugin directory in Claude.
+3. Connect: Claude opens a gripgrams.com page. Sign in, check what Claude may do, and choose **Allow**.
 
 ## What is inside
 
