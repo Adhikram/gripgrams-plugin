@@ -1,7 +1,7 @@
 {
   "name": "gripgrams",
   "displayName": "GripGrams",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Plan and log your health in GripGrams from Claude: tasks and medicine reminders, gym routines and workouts, meal plans, food, water and weight, for you or someone in your household.",
   "author": { "name": "Adhikram Maitra", "url": "https://github.com/Adhikram" },
   "homepage": "https://gripgrams.com",
